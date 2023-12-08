@@ -1,7 +1,9 @@
 # Q1: Virtualization 
 ## 1.	Download and install Virtual Box.
-![Screenshot (96)](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/cca85ad1-c2a1-4d3e-b180-35acb875b537)
+## 2.	Download the Ubuntu VM from osboxes.org (https://www.osboxes.org) a.Image: Ubuntu 23.10 Mantic Minotaur b.Type: VirtualBox (VDI) 64bit
 ## 3.	Import the Ubuntu VM in the virtual box by creating a new VM.
+![Screenshot (96)](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/cca85ad1-c2a1-4d3e-b180-35acb875b537)
+
 ![Screenshot (95)](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/015ef410-0475-4122-9ea5-928c1f699f7e)
 ## 4.   login screen of the Ubuntu OS. 
 ![Screenshot from 2023-12-08 11-14-49](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/0e4d4718-f7e1-48bd-bfd5-bcd5de84dc35)
@@ -36,6 +38,7 @@
 ## 3.	Test the app locally 
 ![Screenshot from 2023-12-07 16-08-04](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/94f2dbeb-a053-441a-8439-bebe4a559093)
 ## 4.   Deploy the same app in Github Pages 
+![Screenshot from 2023-12-08 12-31-05](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/39bd6dc5-d178-4ab2-9df9-f31897790c54)
 # Q5: Deploy the app in Github Pages via Jenkins
 ## 1.	Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 
 ![Screenshot from 2023-12-08 12-05-36](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/eccd4a76-97f0-4c3b-9762-369e0eb3141d)

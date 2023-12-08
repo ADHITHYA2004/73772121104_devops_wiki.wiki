@@ -19,4 +19,15 @@
 ## 6.	Commit the file to the repo.  
 ![Screenshot from 2023-12-07 10-23-14](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/10514855-5859-4997-8c5c-e2bcd6ac5a64)
 ## 7.	Push the file to the remote repo.
-![Screenshot from 2023-12-07 10-31-06](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/a5b002d5-d4cd-411a-a766-e1537ca8d8c7)
+![Screenshot from 2023-12-07 10-34-38](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/61d7bd5d-0144-4386-878e-59b83320c58f)
+![Screenshot from 2023-12-07 10-37-46](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/75ad35e1-ba2d-401b-987c-8a6c6679d1eb)
+# Q3: Jenkins 
+## 1.	Download and install Jenkins in the Ubuntu VM
+![Screenshot from 2023-12-07 02-00-25](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/adc9fc0c-86db-4761-90f8-e8010a132dfd)
+## 2.	Configure Jenkins with the user name of your register number and take the screenshot of the homepage 
+![Screenshot from 2023-12-07 12-28-04](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/90089713-daee-4a50-a1da-f1dd34346063)
+## 
+![Screenshot from 2023-12-07 12-28-04](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/cbe8bd4e-bc05-4fd8-b18f-b1a86a89e4d4)
+
+
+

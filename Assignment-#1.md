@@ -25,6 +25,7 @@
 # Q3: Jenkins 
 ## 1.	Download and install Jenkins in the Ubuntu VM
 ![Screenshot from 2023-12-07 02-00-25](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/adc9fc0c-86db-4761-90f8-e8010a132dfd)
+![Screenshot from 2023-12-07 11-05-03](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/18fed79c-f995-46a0-a6c8-4d6762106bde)
 ## 2.	Configure Jenkins with the user name of your register number and take the screenshot of the homepage 
 ![Screenshot from 2023-12-07 12-28-04](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/90089713-daee-4a50-a1da-f1dd34346063)
 ## 3.	Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 

@@ -26,8 +26,21 @@
 ![Screenshot from 2023-12-07 02-00-25](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/adc9fc0c-86db-4761-90f8-e8010a132dfd)
 ## 2.	Configure Jenkins with the user name of your register number and take the screenshot of the homepage 
 ![Screenshot from 2023-12-07 12-28-04](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/90089713-daee-4a50-a1da-f1dd34346063)
-## 
-![Screenshot from 2023-12-07 12-28-04](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/cbe8bd4e-bc05-4fd8-b18f-b1a86a89e4d4)
+## 3.	Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 
+![Screenshot from 2023-12-07 14-12-30](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/1475748a-fa24-4aa4-b3d0-04e5bfb7174c)
+# Q4: Create react app 
+## 1.	Create a basic react app
+![Screenshot from 2023-12-07 15-55-46](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/598ae831-3fcd-4f8c-bc2b-12e51bf33162)
+## 2.	Edit the app to display the below mentioned details
+![Screenshot from 2023-12-08 12-00-27](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/9d7d905a-e60f-433b-b939-f16773ff5994)
+## 3.	Test the app locally 
+![Screenshot from 2023-12-07 16-08-04](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/94f2dbeb-a053-441a-8439-bebe4a559093)
+## 4.   Deploy the same app in Github Pages 
+# Q5: Deploy the app in Github Pages via Jenkins
+## 1.	Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 
+![Screenshot from 2023-12-08 12-05-36](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/eccd4a76-97f0-4c3b-9762-369e0eb3141d)
+## 2.   Automate the deployment of above created code in this job. The job should be successfully executed 
+![Screenshot from 2023-12-07 20-42-54](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/44505ea9-235a-4e72-8423-4df238062046)
 
 
 

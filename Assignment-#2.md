@@ -14,3 +14,25 @@
 ## Create an account in DockerHub with the personal email ID
 ![Screenshot from 2023-12-08 18-09-39](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/c89d347d-6dca-4d9d-b083-c3c42e113d6a)
 ## Pull the image called alpine
+![Screenshot from 2023-12-09 11-52-59](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/e5f8dbb5-c78c-4d0d-9794-54f8d6577c29)
+## Tag the alpine image with your register_number
+![Screenshot from 2023-12-09 11-54-29](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/b49f50ba-7295-479e-a2a8-da218b1c61b9)
+## Push the new image to the dockerhub
+![Screenshot from 2023-12-09 12-08-30](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/a7316e61-f439-4bf0-b90a-29a23398fbd8)
+# Q3: Prometheus 
+## Download and install Prometheus in the Ubuntu VM
+![Screenshot from 2023-12-09 16-03-27](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/8e0c1378-1966-4016-b71f-e2cca9cc5540)
+![Screenshot from 2023-12-09 18-36-49](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/def76955-86ed-4a63-875c-42c1d6e72002)
+
+## Configure Prometheus to scrape basic metrics from the machine itself
+
+## Confirm that Prometheus is up and running by accessing its web interface 
+
+## Check the "Targets" page to ensure that Prometheus is successfully scraping metrics
+
+# Q4: Grafana 
+## Download and install Grafana in the Ubuntu VM 
+![Screenshot from 2023-12-09 18-27-57](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/8f7afe98-0550-44ae-b3e1-6962f7170c8e)
+## Configure Prometheus as a data source in Grafana. 
+
+## Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 

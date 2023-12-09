@@ -5,9 +5,9 @@
 ## Create a file named Registration_Number
 ![Screenshot from 2023-12-09 11-33-54](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/eb0dcb9a-8619-48af-a248-b3b714d1ac96)
 ## Install the package called tree
-
+![Screenshot from 2023-12-09 21-56-23](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/2b5d7a70-0473-4a27-bdc6-7595fd81a6ae)
 ## Commit the Ansible playbook to GitHub repo
-
+![Screenshot from 2023-12-09 21-37-04](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/d66a5b36-8a13-4553-9166-488d22122322)
 # Q2: Containerization and Orchestration | Docker 
 ## Download and install Docker in the Ubuntu VM 
 ![Screenshot from 2023-12-08 17-38-17](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/5ba01c90-1701-44b5-876d-02d5d30e7180)

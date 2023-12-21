@@ -25,14 +25,22 @@
 ![Screenshot from 2023-12-09 18-36-49](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/def76955-86ed-4a63-875c-42c1d6e72002)
 
 ## Configure Prometheus to scrape basic metrics from the machine itself
+![Screenshot from 2023-12-22 00-38-38](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/aab7b152-f686-4af3-bac2-449aac62bb08)
 
 ## Confirm that Prometheus is up and running by accessing its web interface 
-
+![Screenshot from 2023-12-22 00-43-42](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/f1173bbf-a1bc-4a6b-b38c-519eef78fe11)
+![Screenshot from 2023-12-22 00-44-53](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/42764727-536f-4e25-9225-484582569b86)
 ## Check the "Targets" page to ensure that Prometheus is successfully scraping metrics
+![Screenshot from 2023-12-22 00-47-02](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/b51d4309-d5d4-45d4-9273-5be988a9052c)
 
 # Q4: Grafana 
 ## Download and install Grafana in the Ubuntu VM 
 ![Screenshot from 2023-12-09 18-27-57](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/8f7afe98-0550-44ae-b3e1-6962f7170c8e)
 ## Configure Prometheus as a data source in Grafana. 
+![Screenshot from 2023-12-22 01-23-26](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/6a5c6c9d-e477-424e-b380-7523d59665b4)
+![Screenshot from 2023-12-22 01-26-56](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/0f3794d3-06df-4997-97f2-69507b24699b)
 
 ## Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
+![Screenshot from 2023-12-22 01-33-15](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/e074a4ec-0491-4db4-99f7-de7fb9bad6dc)
+![Screenshot from 2023-12-22 01-39-46](https://github.com/ADHITHYA2004/73772121104_devops_wiki/assets/123373467/53160e89-14b9-4ba0-afbb-8f03b2bca19c)
+
